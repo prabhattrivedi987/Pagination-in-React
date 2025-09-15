@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.item-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+
+.pages {
+  border: 1px solid black;
+  display: inline;
+  margin: 2px;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.span-btn {
+  border: 1px solid black;
+  font-size: 25px;
+  border-radius: 5px;
+  margin: 2px;
+  cursor: pointer;
+}
+.active {
+  background: aqua;
+}
